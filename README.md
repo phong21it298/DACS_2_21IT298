@@ -1,6 +1,4 @@
-
-
-\#Đồ án cơ sở 2 - IVORY Bookstore
+\# Đồ án cơ sở 2 - IVORY Bookstore
 
 
 
